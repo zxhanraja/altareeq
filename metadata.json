@@ -1,0 +1,7 @@
+{
+  "name": "ALTAREEQ Overseas Employment",
+  "description": "A premium overseas recruitment consultancy website connecting skilled professionals with life-changing opportunities in Gulf countries.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
